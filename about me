@@ -1,0 +1,57 @@
+<html>
+<head><title>
+Nate's All About Me </title> 
+<link rel = "stylesheet" href="style.css">
+</head> 
+<body>
+ <h1>
+   Who am I?
+ </h1>
+ <h2>
+   What I study
+ </h2>
+  <p> I am studying cybersecurity and global policy at the University of Indiana Bloomington. I want to earn my bachelors and become a fluent speaker in spanish. I'm taking 6 classes this semester: </p>
+  <ol>
+  <li>Media and Industry Managment</li>
+  <li>Intro to Folklore</li>
+  <li>Intro to Brazilian Jiu Jitsu</li>
+  <li>Intro to informatics</li>
+  <li>Psychology</li>
+  <li>Linguistics Seminar</li>
+  </ol>
+  
+  <h2>
+  My Favorite TV Shows
+  </h2>
+  <ul>
+  <li>Better Call Saul</li>
+  <li>Dexter</li>
+  <li>You</li>
+  <li>Breaking Bad</li>
+  <li>AOT</li>
+  <li>Invincible</li>
+  <li>The Boys</li>
+  </ul>
+  <h4>What other things do I watch for fun?</h4>
+  <p>I like to watch the UFC, here is all about the UFC. My favorite fighters are Ilia topuria, Charles Oliveira, and Joshua Van.
+  <a href="https://www.ufc.com/about">Learn about the UFC on the UFC website.</a> </p>
+  <details> <strong>Better Call Saul</strong>. I love the way the story is built.
+    <summary>
+      My Favorite Show is:
+    </summary>
+    <img src ="https://i.pinimg.com/originals/b0/44/56/b04456ca4c82d9674a987acce29a35ab.jpg" alt="The main character Jimmy Mcgill" width="300">
+  </details>
+  <h2>My Strudel Song</h2>
+ <iframe src = "https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKc2V0Y3BtKDI3KQpQaWFubzoKbm90ZSgiZTYgYjUgYjUgZTYgYjUgYjUgZTYgYjUgZjYgYjUiKS5zb3VuZCgicGlhbm8iKS50cmFuc3Bvc2UoIjwwIDAgMCAwIDAgMCAtMiAtMiAwIDAgLTIgLTIgLTQgLTQgLTYgLTYgLTQgLTQgLTYgLTY%2BIikKRGVlcFBpYW5vOgpub3RlKCI8fiB%2BIH4gfiBlMiBnMiBnczIgfiBlMiBnMiBnczIgfiBjMiBlMiBlczIgfiBjMiBlMiBlczIgfj4iKS5zb3VuZCgicGlhbm8iKQpUaWNrOiAKbm90ZSgiZTUqMjAiKS5zb3VuZCgicGluayIpLmRlY2F5KCIuMDIiKS5zdXN0YWluKCIwIikucmVsZWFzZSgiLjAxIikuZ2FpbigiLjI1IikKQmFzczogCm5vdGUoIjx%2BIH4gfiB%2BIGUyIGUyIGUyIH4gZTIgZTIgZTIgfiBlMiBlMiBlMiB%2BIGUyIGUyIGUyIH4%2BIikuc291bmQoInNpbmUiKS5nYWluKCIuMDgiKS5scGYoIjUwMCIpLmF0dGFjaygiLjE1IikucmVsZWFzZSgiLjgiKQpHdWl0YXI6IApub3RlKCI8fiB%2BIH4gfiB%2BIH4gfiB%2BIH4gfiB%2BIH4gYzIgZTIgZXMyIH4gYzIgZTIgZXMyIH4%2BIikuc291bmQoImdtX2VsZWN0cmljX2d1aXRhcl9jbGVhbiIpLmdhaW4oLjcp" width= "100%" height= "400" > </iframe> 
+  <div class="intro">
+    <h2>What is important to me?</h2>
+
+  </div>
+  
+  <div class="box-model">One thing that is really important to me is the people around me. I have a lot of great people around me who support me through everything. They help me be the person I am and help shape my path. Contradicting that though, being alone is also very important to me. I think enjoying being alone is one of the most important traits you can possibly have. If you are comfortable with having no one, then nothing will break you. Your mind is your temple, the more you reinforce it the better. Another thing that is very important to me is problem solving. This pretty much applies to everything, but learning how to overcome things is such a great skill to have.
+  
+  
+  
+  
+</body>
+</html>
