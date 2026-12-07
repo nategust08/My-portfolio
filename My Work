@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>My Work</h1>
+  <p><a href="index.html">Back to About Me</a></p>
+
+  <h2>Generative Art: Spangled Harmonica</h2>
+  <p>
+    It almost looks like a bunch of colorful radiowaves. I took inspiration from a liquid art game on my phone.
+  </p>
+  <iframe
+    src="https://editor.p5js.org/nategust/full/Pr-Ga7i43"
+    title="Generative art project"
+    width="100%"
+    height="500">
+  </iframe>
+  <p>
+    <a href="https://editor.p5js.org/nategust/full/Pr-Ga7i43" target="_blank">
+      Open the generative art separately
+    </a>
+  </p>
+
+  <h2>Strudel Song: Halloween Theme Song </h2>
+  <p>
+    It sounds like the original Halloween theme song. I tried to add a those little signiture details to make it sound as good as possible.
+  </p>
+  <iframe
+    src="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKc2V0Y3BtKDI3KQpQaWFubzoKbm90ZSgiZTYgYjUgYjUgZTYgYjUgYjUgZTYgYjUgZjYgYjUiKS5zb3VuZCgicGlhbm8iKS50cmFuc3Bvc2UoIjwwIDAgMCAwIDAgMCAtMiAtMiAwIDAgLTIgLTIgLTQgLTQgLTYgLTYgLTQgLTQgLTYgLTY%2BIikKRGVlcFBpYW5vOgpub3RlKCI8fiB%2BIH4gfiBlMiBnMiBnczIgfiBlMiBnMiBnczIgfiBjMiBlMiBlczIgfiBjMiBlMiBlczIgfj4iKS5zb3VuZCgicGlhbm8iKQpUaWNrOiAKbm90ZSgiZTUqMjAiKS5zb3VuZCgicGluayIpLmRlY2F5KCIuMDIiKS5zdXN0YWluKCIwIikucmVsZWFzZSgiLjAxIikuZ2FpbigiLjI1IikKQmFzczogCm5vdGUoIjx%2BIH4gfiB%2BIGUyIGUyIGUyIH4gZTIgZTIgZTIgfiBlMiBlMiBlMiB%2BIGUyIGUyIGUyIH4%2BIikuc291bmQoInNpbmUiKS5nYWluKCIuMDgiKS5scGYoIjUwMCIpLmF0dGFjaygiLjE1IikucmVsZWFzZSgiLjgiKQpHdWl0YXI6IApub3RlKCI8fiB%2BIH4gfiB%2BIH4gfiB%2BIH4gfiB%2BIH4gYzIgZTIgZXMyIH4gYzIgZTIgZXMyIH4%2BIikuc291bmQoImdtX2VsZWN0cmljX2d1aXRhcl9jbGVhbiIpLmdhaW4oLjcp"
+    title="Strudel song"
+    width="100%"
+    height="400">
+  </iframe>
+  <p>
+    <a href="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKc2V0Y3BtKDI3KQpQaWFubzoKbm90ZSgiZTYgYjUgYjUgZTYgYjUgYjUgZTYgYjUgZjYgYjUiKS5zb3VuZCgicGlhbm8iKS50cmFuc3Bvc2UoIjwwIDAgMCAwIDAgMCAtMiAtMiAwIDAgLTIgLTIgLTQgLTQgLTYgLTYgLTQgLTQgLTYgLTY%2BIikKRGVlcFBpYW5vOgpub3RlKCI8fiB%2BIH4gfiBlMiBnMiBnczIgfiBlMiBnMiBnczIgfiBjMiBlMiBlczIgfiBjMiBlMiBlczIgfj4iKS5zb3VuZCgicGlhbm8iKQpUaWNrOiAKbm90ZSgiZTUqMjAiKS5zb3VuZCgicGluayIpLmRlY2F5KCIuMDIiKS5zdXN0YWluKCIwIikucmVsZWFzZSgiLjAxIikuZ2FpbigiLjI1IikKQmFzczogCm5vdGUoIjx%2BIH4gfiB%2BIGUyIGUyIGUyIH4gZTIgZTIgZTIgfiBlMiBlMiBlMiB%2BIGUyIGUyIGUyIH4%2BIikuc291bmQoInNpbmUiKS5nYWluKCIuMDgiKS5scGYoIjUwMCIpLmF0dGFjaygiLjE1IikucmVsZWFzZSgiLjgiKQpHdWl0YXI6IApub3RlKCI8fiB%2BIH4gfiB%2BIH4gfiB%2BIH4gfiB%2BIH4gYzIgZTIgZXMyIH4gYzIgZTIgZXMyIH4%2BIikuc291bmQoImdtX2VsZWN0cmljX2d1aXRhcl9jbGVhbiIpLmdhaW4oLjcp" target="_blank">
+      Open the song separately
+    </a>
+  </p>
+
+  <h2>R Data Visualizations</h2>
+
+  <h3>Episode Ratings</h3>
+  <p>[Briefly describe what this chart shows.]</p>
+<img src="01_episode_ratings.png" alt="Chart showing episode ratings">
+       alt="This chart shows the ratings of episodes. The median of episode ratings are around 8.2">
+
+  <h3>[Title of visualization 2]</h3>
+  <p>[Briefly describe what this chart shows.]</p>
+  <img src="02_ratings_over_time.png" alt="Chart showing ratings over time">
+       alt="This chart also shows ratings but it gives more information. It shows the timeline of how the ratings progressed throughout the show">
+
+  <h3>[Title of visualization 3]</h3>
+  <p>[Briefly describe what this chart shows.]</p>
+  <img src="03_summary_words.png" alt="Chart showing the summary of words">
+       alt="This chart shows the use of words in episode descriptions. It shows and proves who are the main characters of the show.">
+
+  <h2>Reflection</h2>
+  <p>
+    Working on these projects showed me that code can be creative and analytical. I used it to make patterns in my art and music, and to make patterns in data easier to see. I’d like to keep exploring how small changes in code can create very different results.
+  </p>
+</body>
+</html>
